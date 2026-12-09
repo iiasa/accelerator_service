@@ -11,6 +11,7 @@ spec:
     metadata:
       labels:
         app: accelerator-scheduler
+        logger: bnr-acl
       annotations:
         kubernetes.io/restart-at: "2026-04-18T16:48:22+0661"
     spec:
