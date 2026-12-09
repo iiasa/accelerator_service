@@ -12,6 +12,7 @@ spec:
     metadata:
       labels:
         app: accelerator-be
+        logger: bnr-acl
       annotations:
         kubernetes.io/restart-at: "2025-11-08T12:01:43+00:00"
     spec:
@@ -83,6 +84,7 @@ spec:
     metadata:
       labels:
         app: redis
+        logger: bnr-acl
     spec:
       containers:
       - name: redis
