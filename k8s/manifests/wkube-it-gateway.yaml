@@ -26,6 +26,7 @@ spec:
     metadata:
       labels:
         app: wkube-it-gateway
+        logger: bnr-acl
     spec:
 
       securityContext:

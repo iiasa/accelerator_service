@@ -11,6 +11,7 @@ spec:
     metadata:
       labels:
         app: xet-reconstruction
+        logger: bnr-acl
       annotations:
         kubernetes.io/restart-at: "2025-10-22T10:50:43+0410"
     spec:

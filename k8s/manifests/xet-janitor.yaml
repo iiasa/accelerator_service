@@ -11,6 +11,7 @@ spec:
     metadata:
       labels:
         app: xet-janitor
+        logger: bnr-acl
       annotations:
         kubernetes.io/restart-at: "2025-04-18T16:48:22+0661"
     spec:
